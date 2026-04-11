@@ -29,6 +29,7 @@ body{
     float: left;
     margin-left: 40px;
     border-radius: 20px;
+    border: none;
     width: 250px;
     height: 35px;
     margin-top: 10px;
