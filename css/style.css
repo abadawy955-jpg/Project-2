@@ -267,6 +267,7 @@ hr {
   font-size: 17px;
   z-index: 888;
   transition: top 0.5s ease;
+  margin-left: 2px;
 }
 .icon-i:hover::after {
   margin-top: -8px;
@@ -387,17 +388,6 @@ hr {
   color: #faf6f0;
   padding-left: 30%;
 }
-.overlay a {
-  display: block;
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.7s ease;
-  padding-left: 35%;
-  text-align: center;
-}
-.overlay0 a {
-  padding-left: 40%;
-}
 .overlay h2,.overlay a {
   position: absolute;
 }
@@ -409,10 +399,16 @@ hr {
   transform: translateY(-15px);
 }
 .overlay a {
+  display: block;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.7s ease;
+  width: 100%;
+  text-align: center;
   bottom: 30px;
   color: #b8922e;
   font-size: 20px;
-  text-decoration: underline;
+  transition: 1s;
 }
 .contaner-fashion {
   display: flex;
@@ -433,7 +429,7 @@ hr {
   opacity: 1;
   transform: translateY(0);
   padding-top: 20px;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
 }
 .fashion0 img {
   width: 100%;
@@ -1160,26 +1156,25 @@ hr {
   height: 450px;
   margin-top: 50px;
   transition: 0.4s ease-in-out;
-  box-shadow: 0px -8px 15px 1px rgba(79, 79, 79, 0.3), 0px 8px 15px 1px rgba(79, 79, 79, 0.3);
+  box-shadow: 0px 4px 20px  rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  border-radius: 10px;
+  filter: sepia(15%) contrast(95%) ;
 }
 .Latest-div:hover {
   transition: 0.4s;
   transform: scale(1.03, 1.03);
+  filter: sepia(0%) contrast(100%) ;
 }
+
 .Latest-div1 {
   background-image: url(../images/6c8da0edf1c8716e2382243c48dbcd23.jpg);
-  background-size: cover;
-  border-radius: 10px;
 }
 .Latest-div2 {
   background-image: url(../images/1662cc01ee535a042fdec4c227e064a9.jpg);
-  background-size: cover;
-  border-radius: 10px;
 }
 .Latest-div3 {
   background-image: url(../images/9467de85a523888087834da510161c72.jpg);
-  background-size: cover;
-  border-radius: 10px;
 }
 .parent-latest {
   width: 90%;
@@ -1213,7 +1208,7 @@ hr {
   transition: 0.4s;
   color: #c9a84c;
 }
-.parent-latest h2:hover {
+.parent-latest div:hover h2 {
   color: #b8922e;
 }
 /* /////////////////////////////////////////////////////////////////// */
