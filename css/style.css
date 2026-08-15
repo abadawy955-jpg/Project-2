@@ -573,7 +573,7 @@ hr {
   transition: 1s;
 }
 .week-back2 {
-  background-image: url(../images/088ff29444c1362c571f9cc298b8cb52.jpg);
+  background-image: url(../images/2d53dc4ba7dc2ae80b547b0023d2723e.jpg);
   background-size: cover;
   z-index: 1;
 }
@@ -607,7 +607,7 @@ hr {
   transition: 1s;
 }
 .week-back3 {
-  background-image: url(../images/a9bd56f729ecb8dff051b1967aa40611.jpg);
+  background-image: url(../images/beige2.jpg);
   background-size: cover;
   z-index: 1;
 }
@@ -642,7 +642,7 @@ hr {
   position: relative;
 }
 .week-back4 {
-  background-image: url(../images/9b9513bf8acdad2fac82d008c1b86b4d.jpg);
+  background-image: url(../images/beige3.jpg);
   background-size: cover;
   z-index: 1;
 }
@@ -1161,12 +1161,11 @@ hr {
   border-radius: 10px;
   filter: sepia(15%) contrast(95%) ;
 }
-.Latest-div:hover {
+ .Latest-div:hover {
   transition: 0.4s;
   transform: scale(1.03, 1.03);
   filter: sepia(0%) contrast(100%) ;
 }
-
 .Latest-div1 {
   background-image: url(../images/6c8da0edf1c8716e2382243c48dbcd23.jpg);
 }
